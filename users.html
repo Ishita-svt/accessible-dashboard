@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Management | Employee Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer>
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+<p class="brand">Employee Dashboard</p>
+<nav aria-label="Header navigation">
+<a href="index.html">Home</a>
+</nav>
+</header>
+  <div class="layout">
+    <aside>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="index.html">Dashboard</a>
+</li>
+<li>
+<a href="users.html" aria-current="page">Users</a>
+</li>
+<li>
+<a href="settings.html">Settings</a>
+</li>
+</ul>
+</nav>
+</aside>
+    <main id="main" tabindex="-1">
+      <h1>User Management</h1>
+      <section aria-labelledby="users-heading">
+<h2 id="users-heading">Registered users</h2>
+<button id="openModal" type="button" aria-haspopup="dialog">Add User</button>
+<table>
+<caption>Employee directory</caption>
+<thead>
+<tr>
+<th scope="col">Name</th>
+<th scope="col">Email</th>
+<th scope="col">Role</th>
+</tr>
+</thead>
+<tbody id="userTable">
+<tr>
+<td>Aman</td>
+<td>aman@example.com</td>
+<td>Developer</td>
+</tr>
+</tbody>
+</table>
+<p id="message" role="status">
+</p>
+</section>
+<dialog id="modal" aria-labelledby="modalTitle">
+<h2 id="modalTitle">Add New User</h2>
+<form id="userForm">
+<fieldset>
+<legend>User Details</legend>
+<label for="name">Full Name (required)</label>
+<input id="name" name="name" required autofocus autocomplete="name">
+<label for="email">Email (required)</label>
+<input type="email" id="email" name="email" required autocomplete="email">
+<label for="role">Role (required)</label>
+<select id="role" name="role" required>
+<option value="">Select Role</option>
+<option>Developer</option>
+<option>Designer</option>
+<option>Manager</option>
+</select>
+</fieldset>
+<button type="submit">Save User</button> <button type="button" id="closeModal">Cancel</button>
+</form>
+</dialog>
+    </main>
+  </div>
+  <footer>
+<p>&copy; 2026 Employee Dashboard</p>
+</footer>
+</body>
+</html>

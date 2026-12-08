@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Settings | Employee Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer>
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+<p class="brand">Employee Dashboard</p>
+<nav aria-label="Header navigation">
+<a href="index.html">Home</a>
+</nav>
+</header>
+  <div class="layout">
+    <aside>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="index.html">Dashboard</a>
+</li>
+<li>
+<a href="users.html">Users</a>
+</li>
+<li>
+<a href="settings.html" aria-current="page">Settings</a>
+</li>
+</ul>
+</nav>
+</aside>
+    <main id="main" tabindex="-1">
+      <h1>Account Settings</h1>
+      <section aria-labelledby="profile-heading">
+<h2 id="profile-heading">Profile</h2>
+<form id="settingsForm">
+<fieldset>
+<legend>Personal Information</legend>
+<label for="username">Username (required)</label>
+<input id="username" name="username" required minlength="3" autocomplete="username" aria-describedby="username-help">
+<p id="username-help">Enter at least three characters.</p>
+<label for="useremail">Email Address (required)</label>
+<input type="email" id="useremail" name="email" required autocomplete="email">
+</fieldset>
+<button type="submit">Save Settings</button>
+</form>
+<p id="settingsMessage" role="status">
+</p>
+</section>
+    </main>
+  </div>
+  <footer>
+<p>&copy; 2026 Employee Dashboard</p>
+</footer>
+</body>
+</html>
